@@ -1,0 +1,155 @@
+<?xml version="1.0" encoding="utf-8"?>
+<ScrollView xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#0D1B2A">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="24dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="📋"
+            android:textSize="48sp"
+            android:layout_gravity="center"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="FORMULAIRE CONTACT"
+            android:textSize="22sp"
+            android:textStyle="bold"
+            android:textColor="#E8F4FD"
+            android:letterSpacing="0.15"
+            android:layout_gravity="center"
+            android:layout_marginBottom="32dp"/>
+
+        <!-- Nom -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="NOM &amp; PRÉNOM"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#38BDF8"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="6dp"/>
+        <EditText
+            android:id="@+id/nom"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Ex : LACHGAR Mohamed"
+            android:inputType="textPersonName"
+            android:background="@drawable/input_bg"
+            android:padding="14dp"
+            android:textColor="#E8F4FD"
+            android:textColorHint="#3D5A73"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Email -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="EMAIL"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#38BDF8"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="6dp"/>
+        <EditText
+            android:id="@+id/email"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Ex : user@gmail.com"
+            android:inputType="textEmailAddress"
+            android:background="@drawable/input_bg"
+            android:padding="14dp"
+            android:textColor="#E8F4FD"
+            android:textColorHint="#3D5A73"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Téléphone -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="TÉLÉPHONE"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#38BDF8"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="6dp"/>
+        <EditText
+            android:id="@+id/phone"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Ex : +212676000000"
+            android:inputType="phone"
+            android:background="@drawable/input_bg"
+            android:padding="14dp"
+            android:textColor="#E8F4FD"
+            android:textColorHint="#3D5A73"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Adresse -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="ADRESSE"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#38BDF8"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="6dp"/>
+        <EditText
+            android:id="@+id/adresse"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Ex : 23, Hay Salam ..."
+            android:inputType="textPostalAddress"
+            android:background="@drawable/input_bg"
+            android:padding="14dp"
+            android:textColor="#E8F4FD"
+            android:textColorHint="#3D5A73"
+            android:layout_marginBottom="18dp"/>
+
+        <!-- Ville -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="VILLE"
+            android:textSize="11sp"
+            android:textStyle="bold"
+            android:textColor="#38BDF8"
+            android:letterSpacing="0.15"
+            android:layout_marginBottom="6dp"/>
+        <EditText
+            android:id="@+id/ville"
+            android:layout_width="match_parent"
+            android:layout_height="52dp"
+            android:hint="Ex : Agadir"
+            android:inputType="textCapWords"
+            android:background="@drawable/input_bg"
+            android:padding="14dp"
+            android:textColor="#E8F4FD"
+            android:textColorHint="#3D5A73"
+            android:layout_marginBottom="32dp"/>
+
+        <Button
+            android:id="@+id/btnEnvoyer"
+            android:layout_width="match_parent"
+            android:layout_height="54dp"
+            android:text="ENVOYER →"
+            android:textColor="#0D1B2A"
+            android:textStyle="bold"
+            android:textSize="15sp"
+            android:letterSpacing="0.1"
+            android:backgroundTint="#38BDF8"
+            android:stateListAnimator="@null"
+            android:layout_marginBottom="30dp"/>
+    </LinearLayout>
+</ScrollView>

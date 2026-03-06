@@ -1,0 +1,56 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:padding="24dp"
+    android:background="#0D1B2A">
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="✅"
+        android:textSize="48sp"
+        android:layout_gravity="center"
+        android:layout_marginTop="30dp"/>
+
+    <TextView
+        android:id="@+id/titre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="RÉCAPITULATIF"
+        android:textSize="22sp"
+        android:textStyle="bold"
+        android:textColor="#E8F4FD"
+        android:letterSpacing="0.15"
+        android:layout_gravity="center"
+        android:layout_marginBottom="32dp"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:background="@drawable/card_bg"
+        android:padding="20dp">
+
+        <TextView
+            android:id="@+id/recap"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:textSize="16sp"
+            android:textColor="#E8F4FD"
+            android:lineSpacingExtra="8dp"/>
+    </LinearLayout>
+
+    <Button
+        android:id="@+id/btnRetour"
+        android:layout_width="match_parent"
+        android:layout_height="54dp"
+        android:text="← RETOUR"
+        android:textColor="#0D1B2A"
+        android:textStyle="bold"
+        android:textSize="15sp"
+        android:backgroundTint="#38BDF8"
+        android:stateListAnimator="@null"
+        android:layout_marginTop="28dp"/>
+</LinearLayout>
