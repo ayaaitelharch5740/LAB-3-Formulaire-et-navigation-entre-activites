@@ -117,8 +117,8 @@ if (!Patterns.EMAIL_ADDRESS.matcher(sEmail).matches()) {
 
 > Interface finale affichant le compteur et les deux boutons sur émulateur Android.
 
-![Aperçu de l'application ](1.png)
-![Aperçu de l'application ](2.png)
+![Aperçu de l'application ](1.PNG)
+![Aperçu de l'application ](2.PNG)
 
 ---
 
